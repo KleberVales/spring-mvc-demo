@@ -1,1 +1,5 @@
-spring.application.name=spring-mvc-demo
+spring:
+  application:
+    name: spring-mvc-demo
+server:
+  port: 8080
